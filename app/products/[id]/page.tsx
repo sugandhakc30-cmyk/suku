@@ -10,7 +10,8 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
 
   if (!item) {
     return {
-      title: 'Product not found — Sugandha Tech'
+      title: 'Product not found — Sugandha Tech',
+      robots: { index: false, follow: false }
     }
   }
 

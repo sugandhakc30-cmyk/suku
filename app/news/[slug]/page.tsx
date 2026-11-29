@@ -5,7 +5,7 @@ import { news } from '../../../data/news'
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const item = news.find(n => n.slug === params.slug)
-  if (!item) return { title: 'News not found — Sugandha Tech' }
+  if (!item) return { title: 'News not found — Sugandha Tech', robots: { index: false, follow: false } }
   const base = siteMeta().baseUrl
   return {
     title: `${item.title} — Sugandha Tech`,

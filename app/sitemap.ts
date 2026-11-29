@@ -42,7 +42,6 @@ export default async function sitemap(): Promise<SitemapEntry[]> {
     '/editorial-policy',
     '/affiliate-disclosure',
     '/best',
-    '/comparisons',
   ]
 
   staticUrls.forEach((path) => addEntry(path, undefined, path === '' ? 1.0 : 0.8))

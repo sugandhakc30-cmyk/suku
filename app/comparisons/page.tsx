@@ -4,6 +4,10 @@ import { siteMeta } from '../../lib/seo'
 export const metadata: Metadata = {
   title: 'Comparisons — Sugandha Tech',
   description: 'Side-by-side technology comparisons and buying guidance.',
+  robots: {
+    index: false,
+    follow: true
+  },
   alternates: { canonical: `${siteMeta().baseUrl}/comparisons` }
 }
 

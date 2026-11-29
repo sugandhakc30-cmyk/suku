@@ -10,7 +10,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const item = articles.find((a) => a.slug === params.slug)
   if (!item) {
     return {
-      title: 'Review not found — Sugandha Tech'
+      title: 'Review not found — Sugandha Tech',
+      robots: { index: false, follow: false }
     }
   }
   const base = siteMeta().baseUrl || 'https://sugandhatech.in.net'

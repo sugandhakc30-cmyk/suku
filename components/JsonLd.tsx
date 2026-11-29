@@ -10,7 +10,7 @@ export default function JsonLd() {
     '@type': 'Organization',
     name: meta.siteName,
     url: base,
-    logo: `${base}/images/logo.svg`,
+    logo: `${base}/images/channels4_profile.jpg`,
     sameAs: []
   }
   const website = {

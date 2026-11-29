@@ -7,7 +7,7 @@ import { siteMeta } from '../../../lib/seo'
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const item = categories.find((c) => c.slug === params.slug)
-  if (!item) return { title: 'Category not found — Sugandha Tech' }
+  if (!item) return { title: 'Category not found — Sugandha Tech', robots: { index: false, follow: false } }
 
   return {
     title: `${item.name} — Sugandha Tech`,
