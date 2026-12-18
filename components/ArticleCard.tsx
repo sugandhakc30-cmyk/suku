@@ -1,15 +1,18 @@
 
 import Link from 'next/link'
+import Image from 'next/image'
 import type { Article } from '../data/articles'
 
 export default function ArticleCard({ article }: { article: Article }) {
   return (
     <article className="group border border-neutral-200 rounded-xl overflow-hidden bg-white hover:border-brand-300 hover:shadow-lg transition-all duration-300">
       <div className="relative overflow-hidden h-48 bg-neutral-100">
-        <img 
-          src={article.image || '/images/article-1.jpg'} 
-          alt={article.title} 
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+        <Image
+          src={article.image || '/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp'}
+          alt={article.title}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-cover group-hover:scale-105 transition-transform duration-300"
         />
       </div>
       <div className="p-5">

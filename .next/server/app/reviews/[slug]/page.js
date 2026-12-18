@@ -84,11 +84,27 @@ module.exports = require("next/dist/shared/lib/app-router-context.js");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -113,6 +129,22 @@ module.exports = require("next/dist/shared/lib/hooks-client-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context.js");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -220,6 +252,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 8145:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -278,6 +318,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -314,13 +355,14 @@ const routeModule = new AppPageRouteModule({
 
 /***/ }),
 
-/***/ 5536:
+/***/ 6183:
 /***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
 
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 3280, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 9274, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 3349, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 9708, 23));
+Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 3380, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 954, 23))
 
 /***/ }),
@@ -342,6 +384,9 @@ __webpack_require__.d(__webpack_exports__, {
 var jsx_runtime_ = __webpack_require__(6786);
 // EXTERNAL MODULE: ./node_modules/next/navigation.js
 var navigation = __webpack_require__(4980);
+// EXTERNAL MODULE: ./node_modules/next/image.js
+var next_image = __webpack_require__(4178);
+var image_default = /*#__PURE__*/__webpack_require__.n(next_image);
 // EXTERNAL MODULE: ./data/articles.ts
 var articles = __webpack_require__(2049);
 ;// CONCATENATED MODULE: ./components/ReviewSummary.tsx
@@ -488,11 +533,16 @@ var seo = __webpack_require__(9051);
 
 
 
+
 async function generateMetadata({ params }) {
     const item = articles/* articles */.D.find((a)=>a.slug === params.slug);
     if (!item) {
         return {
-            title: "Review not found — Sugandha Tech"
+            title: "Review not found — Sugandha Tech",
+            robots: {
+                index: false,
+                follow: false
+            }
         };
     }
     const base = (0,seo/* siteMeta */.N)().baseUrl || "https://sugandhatech.in.net";
@@ -533,10 +583,16 @@ function ReviewPage({ params }) {
                     children: [
                         /*#__PURE__*/ jsx_runtime_.jsx("div", {
                             className: "mb-6 overflow-hidden rounded-2xl border border-slate-200 bg-white",
-                            children: /*#__PURE__*/ jsx_runtime_.jsx("img", {
-                                src: item.image || "/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp",
-                                alt: item.title,
-                                className: "h-72 w-full object-cover"
+                            children: /*#__PURE__*/ jsx_runtime_.jsx("div", {
+                                className: "relative h-72 w-full",
+                                children: /*#__PURE__*/ jsx_runtime_.jsx((image_default()), {
+                                    src: item.image || "/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp",
+                                    alt: item.title,
+                                    fill: true,
+                                    sizes: "(max-width: 1024px) 100vw, 66vw",
+                                    className: "object-cover",
+                                    priority: true
+                                })
                             })
                         }),
                         /*#__PURE__*/ jsx_runtime_.jsx("h1", {
@@ -651,7 +707,7 @@ function ReviewPage({ params }) {
 var __webpack_require__ = require("../../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,565,980,543,49], () => (__webpack_exec__(8145)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,565,980,178,498,49], () => (__webpack_exec__(8145)));
 module.exports = __webpack_exports__;
 
 })();

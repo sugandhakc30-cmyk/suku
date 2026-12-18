@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import Image from 'next/image'
 import { articles } from '../../../data/articles'
 import ReviewSummary from '../../../components/ReviewSummary'
 import ProsCons from '../../../components/ProsCons'
@@ -38,7 +39,16 @@ export default function ReviewPage({ params }: { params: { slug: string } }) {
       <div className="flex flex-col lg:flex-row gap-6">
         <div className="flex-1">
           <div className="mb-6 overflow-hidden rounded-2xl border border-slate-200 bg-white">
-            <img src={item.image || '/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp'} alt={item.title} className="h-72 w-full object-cover" />
+            <div className="relative h-72 w-full">
+              <Image
+                src={item.image || '/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp'}
+                alt={item.title}
+                fill
+                sizes="(max-width: 1024px) 100vw, 66vw"
+                className="object-cover"
+                priority
+              />
+            </div>
           </div>
 
           <h1 className="text-3xl font-bold leading-tight">{item.title}</h1>

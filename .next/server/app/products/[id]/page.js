@@ -318,6 +318,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -395,7 +396,11 @@ async function generateMetadata({ params }) {
     const item = _data_products__WEBPACK_IMPORTED_MODULE_4__/* .products */ .R.find((product)=>product.id === params.id);
     if (!item) {
         return {
-            title: "Product not found — Sugandha Tech"
+            title: "Product not found — Sugandha Tech",
+            robots: {
+                index: false,
+                follow: false
+            }
         };
     }
     const base = (0,_lib_seo__WEBPACK_IMPORTED_MODULE_5__/* .siteMeta */ .N)().baseUrl || "https://sugandhatech.in.net";
@@ -503,7 +508,7 @@ function ProductDetailPage({ params }) {
                                 children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                     className: "relative aspect-square",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_3___default()), {
-                                        src: item.image || "/images/article-2.jpg",
+                                        src: item.image || "/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp",
                                         alt: item.name,
                                         fill: true,
                                         className: "object-contain",
@@ -642,7 +647,7 @@ function ProductDetailPage({ params }) {
 var __webpack_require__ = require("../../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,565,980,662,543,615], () => (__webpack_exec__(9787)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,565,980,178,498,615], () => (__webpack_exec__(9787)));
 module.exports = __webpack_exports__;
 
 })();

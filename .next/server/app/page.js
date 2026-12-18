@@ -76,11 +76,27 @@ module.exports = require("next/dist/shared/lib/app-router-context");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -97,6 +113,22 @@ module.exports = require("next/dist/shared/lib/head-manager-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -196,6 +228,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 2465:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -236,6 +276,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -272,10 +313,11 @@ const routeModule = new AppPageRouteModule({
 
 /***/ }),
 
-/***/ 4033:
+/***/ 510:
 /***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
 
-Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 954, 23))
+Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 954, 23));
+Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 3380, 23))
 
 /***/ }),
 
@@ -565,8 +607,9 @@ function Hero() {
     });
 }
 
-// EXTERNAL MODULE: ./node_modules/next/dist/compiled/react/react.shared-subset.js
-var react_shared_subset = __webpack_require__(2947);
+// EXTERNAL MODULE: ./node_modules/next/image.js
+var next_image = __webpack_require__(4178);
+var image_default = /*#__PURE__*/__webpack_require__.n(next_image);
 ;// CONCATENATED MODULE: ./components/CategoryCard.tsx
 
 
@@ -581,10 +624,12 @@ function CategoryCard({ title, href, description, image, categoryId, categoryNam
         children: [
             image ? /*#__PURE__*/ jsx_runtime_.jsx("div", {
                 className: "relative overflow-hidden h-40 bg-neutral-100",
-                children: /*#__PURE__*/ jsx_runtime_.jsx("img", {
+                children: /*#__PURE__*/ jsx_runtime_.jsx((image_default()), {
                     src: image,
                     alt: displayTitle,
-                    className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    fill: true,
+                    sizes: "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw",
+                    className: "object-cover group-hover:scale-105 transition-transform duration-300"
                 })
             }) : /*#__PURE__*/ jsx_runtime_.jsx("div", {
                 className: "w-full h-40 bg-gradient-to-br from-brand-50 to-blue-50 flex items-center justify-center",
@@ -841,6 +886,21 @@ function Home() {
 }
 
 
+/***/ }),
+
+/***/ 3297:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+exports._ = exports._interop_require_default = _interop_require_default;
+function _interop_require_default(obj) {
+    return obj && obj.__esModule ? obj : {
+        default: obj
+    };
+}
+
+
 /***/ })
 
 };
@@ -850,7 +910,7 @@ function Home() {
 var __webpack_require__ = require("../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,543,615,152,408], () => (__webpack_exec__(2465)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,178,498,615,18], () => (__webpack_exec__(2465)));
 module.exports = __webpack_exports__;
 
 })();

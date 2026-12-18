@@ -3284,8 +3284,7 @@ async function sitemap() {
         "/cookie-policy",
         "/editorial-policy",
         "/affiliate-disclosure",
-        "/best",
-        "/comparisons"
+        "/best"
     ];
     staticUrls.forEach((path)=>addEntry(path, undefined, path === "" ? 1.0 : 0.8));
     articles.forEach((article)=>addEntry(`/reviews/${article.slug}`, article.updated ?? article.date));

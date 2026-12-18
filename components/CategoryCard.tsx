@@ -1,6 +1,6 @@
 
 import Link from 'next/link'
-import React from 'react'
+import Image from 'next/image'
 
 export default function CategoryCard({ 
   title, 
@@ -27,10 +27,12 @@ export default function CategoryCard({
     <Link href={displayHref} className="group block border border-neutral-200 rounded-xl overflow-hidden bg-white hover:border-brand-300 hover:shadow-lg transition-all duration-300">
       {image ? (
         <div className="relative overflow-hidden h-40 bg-neutral-100">
-          <img 
-            src={image} 
-            alt={displayTitle} 
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+          <Image
+            src={image}
+            alt={displayTitle}
+            fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className="object-cover group-hover:scale-105 transition-transform duration-300"
           />
         </div>
       ) : (

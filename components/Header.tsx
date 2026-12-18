@@ -1,6 +1,7 @@
 'use client'
 import Link from 'next/link'
-import React, { useState } from 'react'
+import Image from 'next/image'
+import { useState } from 'react'
 import SearchBar from './SearchBar'
 
 export default function Header({ siteName }: { siteName: string }) {
@@ -19,7 +20,7 @@ export default function Header({ siteName }: { siteName: string }) {
       <div className="container mx-auto flex items-center justify-between py-3.5 px-4">
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative h-11 w-11 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-md group-hover:shadow-lg transition-shadow">
-            <img src="/images/channels4_profile.jpg" alt="Sugandha Tech" className="h-10 w-10 rounded-[6px] object-cover" />
+            <Image src="/images/channels4_profile.jpg" alt={siteName} width={40} height={40} className="rounded-[6px] object-cover" priority />
           </div>
           <span className="hidden sm:block font-semibold text-neutral-900 text-sm">Sugandha Tech</span>
         </Link>

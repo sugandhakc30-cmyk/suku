@@ -76,11 +76,27 @@ module.exports = require("next/dist/shared/lib/app-router-context");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -97,6 +113,22 @@ module.exports = require("next/dist/shared/lib/head-manager-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -196,6 +228,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 9382:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -245,6 +285,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -315,28 +356,28 @@ const metadata = {
 function BestIndex() {
     const picks = [
         {
-            slug: "best-gaming-laptops",
-            title: "Best Gaming Laptops"
+            href: "/reviews/hp-omen-rtx-5070-gaming-laptop-review",
+            title: "Gaming Laptop Review"
         },
         {
-            slug: "best-gaming-pcs",
-            title: "Best Gaming PCs"
+            href: "/guides/gaming-laptop-buying-guide",
+            title: "Gaming Laptop Buying Guide"
         },
         {
-            slug: "best-graphics-cards",
-            title: "Best Graphics Cards"
+            href: "/reviews/best-gaming-laptop",
+            title: "Gaming Laptop Buying Considerations"
         },
         {
-            slug: "best-gaming-monitors",
-            title: "Best Gaming Monitors"
+            href: "/reviews/best-laptop-for-students-2026",
+            title: "Best Laptops for Students"
         },
         {
-            slug: "best-4k-projectors",
-            title: "Best 4K Projectors"
+            href: "/categories/laptops",
+            title: "Laptop Category"
         },
         {
-            slug: "best-gaming-accessories",
-            title: "Best Gaming Accessories"
+            href: "/categories/gaming-accessories",
+            title: "Gaming Accessories"
         }
     ];
     return /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
@@ -348,7 +389,7 @@ function BestIndex() {
             /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                 className: "grid gap-4 sm:grid-cols-2 lg:grid-cols-3",
                 children: picks.map((p)=>/*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)((next_link__WEBPACK_IMPORTED_MODULE_1___default()), {
-                        href: `/best/${p.slug}`,
+                        href: p.href,
                         className: "border rounded p-4 bg-white",
                         children: [
                             /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h3", {
@@ -360,7 +401,7 @@ function BestIndex() {
                                 children: "Buying guide and recommended products."
                             })
                         ]
-                    }, p.slug))
+                    }, p.href))
             })
         ]
     });
@@ -376,7 +417,7 @@ function BestIndex() {
 var __webpack_require__ = require("../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,543], () => (__webpack_exec__(9382)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,498], () => (__webpack_exec__(9382)));
 module.exports = __webpack_exports__;
 
 })();

@@ -76,11 +76,27 @@ module.exports = require("next/dist/shared/lib/app-router-context");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -97,6 +113,22 @@ module.exports = require("next/dist/shared/lib/head-manager-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -196,6 +228,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 9677:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -245,6 +285,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -588,6 +629,8 @@ __webpack_require__.d(__webpack_exports__, {
 
 // EXTERNAL MODULE: external "next/dist/compiled/react/jsx-runtime"
 var jsx_runtime_ = __webpack_require__(6786);
+// EXTERNAL MODULE: ./node_modules/next/dist/compiled/react/react.shared-subset.js
+var react_shared_subset = __webpack_require__(2947);
 // EXTERNAL MODULE: ./node_modules/next/dist/build/webpack/loaders/next-flight-loader/module-proxy.js
 var module_proxy = __webpack_require__(1363);
 ;// CONCATENATED MODULE: ./components/SearchPageClient.tsx
@@ -609,6 +652,7 @@ var seo = __webpack_require__(9051);
 
 
 
+
 const metadata = {
     title: "Search — Sugandha Tech",
     description: "Search reviews, buying guides, and product picks from Sugandha Tech.",
@@ -621,7 +665,13 @@ const metadata = {
     }
 };
 function SearchPage() {
-    return /*#__PURE__*/ jsx_runtime_.jsx(SearchPageClient, {});
+    return /*#__PURE__*/ jsx_runtime_.jsx(react_shared_subset.Suspense, {
+        fallback: /*#__PURE__*/ jsx_runtime_.jsx("div", {
+            className: "text-sm text-gray-600",
+            children: "Loading search…"
+        }),
+        children: /*#__PURE__*/ jsx_runtime_.jsx(SearchPageClient, {})
+    });
 }
 
 
@@ -634,7 +684,7 @@ function SearchPage() {
 var __webpack_require__ = require("../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,543], () => (__webpack_exec__(9677)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,498], () => (__webpack_exec__(9677)));
 module.exports = __webpack_exports__;
 
 })();

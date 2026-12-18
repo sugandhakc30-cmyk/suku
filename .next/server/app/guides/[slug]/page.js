@@ -84,11 +84,27 @@ module.exports = require("next/dist/shared/lib/app-router-context.js");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -113,6 +129,22 @@ module.exports = require("next/dist/shared/lib/hooks-client-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context.js");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -220,6 +252,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 1311:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -278,6 +318,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -346,7 +387,11 @@ __webpack_require__.r(__webpack_exports__);
 async function generateMetadata({ params }) {
     const item = _data_guides__WEBPACK_IMPORTED_MODULE_2__/* .guides */ .k.find((g)=>g.slug === params.slug);
     if (!item) return {
-        title: "Guide not found — Sugandha Tech"
+        title: "Guide not found — Sugandha Tech",
+        robots: {
+            index: false,
+            follow: false
+        }
     };
     const base = (0,_lib_seo__WEBPACK_IMPORTED_MODULE_3__/* .siteMeta */ .N)().baseUrl;
     return {
@@ -420,7 +465,7 @@ function GuidePage({ params }) {
 var __webpack_require__ = require("../../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,565,980,543,308], () => (__webpack_exec__(1311)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,565,980,498,308], () => (__webpack_exec__(1311)));
 module.exports = __webpack_exports__;
 
 })();

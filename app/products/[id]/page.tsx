@@ -83,7 +83,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
           <div className="overflow-hidden rounded-2xl border bg-slate-50 p-6">
             <div className="relative aspect-square">
               <Image
-                src={item.image || '/images/article-2.jpg'}
+                src={item.image || '/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp'}
                 alt={item.name}
                 fill
                 className="object-contain"

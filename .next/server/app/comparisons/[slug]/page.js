@@ -84,11 +84,27 @@ module.exports = require("next/dist/shared/lib/app-router-context.js");
 
 /***/ }),
 
+/***/ 1830:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/get-img-props");
+
+/***/ }),
+
 /***/ 199:
 /***/ ((module) => {
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hash");
+
+/***/ }),
+
+/***/ 6864:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/head");
 
 /***/ }),
 
@@ -113,6 +129,22 @@ module.exports = require("next/dist/shared/lib/hooks-client-context");
 
 "use strict";
 module.exports = require("next/dist/shared/lib/hooks-client-context.js");
+
+/***/ }),
+
+/***/ 2210:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config");
+
+/***/ }),
+
+/***/ 5359:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/image-config-context");
 
 /***/ }),
 
@@ -220,6 +252,14 @@ module.exports = require("next/dist/shared/lib/utils");
 
 /***/ }),
 
+/***/ 8658:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/shared/lib/utils/warn-once");
+
+/***/ }),
+
 /***/ 4762:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -260,7 +300,7 @@ const tree = {
         '[slug]',
         {
         children: ['__PAGE__', {}, {
-          page: [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 5040)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\comparisons\\[slug]\\page.tsx"],
+          page: [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 5678)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\comparisons\\[slug]\\page.tsx"],
           
         }]
       },
@@ -278,6 +318,7 @@ const tree = {
       },
         {
           'layout': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 576)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\layout.tsx"],
+'not-found': [() => Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6061)), "C:\\Users\\SUGANDHA\\Downloads\\files\\app\\not-found.tsx"],
           
         }
       ]
@@ -324,19 +365,58 @@ Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_
 
 /***/ }),
 
-/***/ 5040:
+/***/ 5678:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
+// ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ ComparisonPage)
-/* harmony export */ });
-/* harmony import */ var next_navigation__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4980);
-/* harmony import */ var next_navigation__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(next_navigation__WEBPACK_IMPORTED_MODULE_0__);
 
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  "default": () => (/* binding */ ComparisonPage),
+  generateMetadata: () => (/* binding */ generateMetadata),
+  generateStaticParams: () => (/* binding */ generateStaticParams)
+});
+
+// EXTERNAL MODULE: ./node_modules/next/navigation.js
+var navigation = __webpack_require__(4980);
+;// CONCATENATED MODULE: ./data/comparisons.ts
+const comparisons = [];
+/* harmony default export */ const data_comparisons = ((/* unused pure expression or super */ null && (comparisons)));
+
+// EXTERNAL MODULE: ./lib/seo.ts
+var seo = __webpack_require__(9051);
+;// CONCATENATED MODULE: ./app/comparisons/[slug]/page.tsx
+
+
+
+function generateStaticParams() {
+    return comparisons.map((comparison)=>({
+            slug: comparison.slug
+        }));
+}
+function generateMetadata({ params }) {
+    const item = comparisons.find((comparison)=>comparison.slug === params.slug);
+    if (!item) {
+        return {
+            title: "Comparison not found — Sugandha Tech",
+            robots: {
+                index: false,
+                follow: false
+            }
+        };
+    }
+    return {
+        title: `${item.title} — Sugandha Tech`,
+        description: item.description,
+        alternates: {
+            canonical: `${(0,seo/* siteMeta */.N)().baseUrl}/comparisons/${item.slug}`
+        }
+    };
+}
 function ComparisonPage() {
-    (0,next_navigation__WEBPACK_IMPORTED_MODULE_0__.notFound)();
+    (0,navigation.notFound)();
 }
 
 
@@ -349,7 +429,7 @@ function ComparisonPage() {
 var __webpack_require__ = require("../../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,735,565,980,543], () => (__webpack_exec__(4762)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,565,980,498], () => (__webpack_exec__(4762)));
 module.exports = __webpack_exports__;
 
 })();

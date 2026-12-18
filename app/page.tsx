@@ -27,7 +27,7 @@ export default function Home() {
             <div className="p-8 md:p-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border border-white/20 rounded-full mb-6 backdrop-blur-sm">
                 <span className="w-2 h-2 bg-blue-400 rounded-full"></span>
-                <span className="text-xs font-semibold uppercase tracking-wider text-blue-300">Editor's Pick</span>
+                <span className="text-xs font-semibold uppercase tracking-wider text-blue-300">Editor&apos;s Pick</span>
               </div>
               
               <h2 className="text-3xl md:text-5xl font-bold leading-tight mb-5 text-white">
@@ -62,7 +62,7 @@ export default function Home() {
                   </li>
                   <li className="flex justify-between items-center gap-4 pb-4 border-b border-white/10">
                     <span className="text-neutral-400">Display</span>
-                    <strong className="text-white font-semibold">16" WQXGA</strong>
+                    <strong className="text-white font-semibold">16&quot; WQXGA</strong>
                   </li>
                   <li className="flex justify-between items-center gap-4">
                     <span className="text-neutral-400">Refresh Rate</span>

@@ -22,8 +22,8 @@ We collect information you provide directly to us, such as when you subscribe to
 Sugandha Tech uses cookies and similar tracking technologies to enhance user experience, analyze website traffic, and deliver customized content. 
 
 3. Google AdSense and Third-Party Advertising
-- Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to our website or other websites.
-- Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our site and/or other sites on the Internet.
+- Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to our website or other websites.
+- Google&apos;s use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our site and/or other sites on the Internet.
 - Users may opt out of personalized advertising by visiting Google Ads Settings (https://www.google.com/settings/ads). Alternatively, you can opt out of third-party vendor use of cookies for personalized advertising by visiting www.aboutads.info.
 
 4. Affiliate Links Disclosure

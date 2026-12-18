@@ -1,5 +1,6 @@
 
 import Link from 'next/link'
+import Image from 'next/image'
 
 type Props = {
   productName: string
@@ -33,10 +34,12 @@ export default function ProductCard({
   return (
     <div className="group border border-neutral-200 rounded-xl overflow-hidden bg-white hover:border-brand-300 hover:shadow-lg transition-all duration-300">
       <div className="relative overflow-hidden h-44 bg-neutral-100">
-        <img 
-          src={image || '/images/article-2.jpg'} 
-          alt={productName} 
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+        <Image
+          src={image || '/images/HP-OMEN-Ultra-Slim-RTX-5070-Gaming-Laptop.webp'}
+          alt={productName}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-cover group-hover:scale-105 transition-transform duration-300"
         />
       </div>
       <div className="p-5">
