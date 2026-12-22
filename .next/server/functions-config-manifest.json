@@ -1,19 +1,19 @@
 {
   "version": 1,
   "functions": {
-    "/_not-found": {},
-    "/best": {},
-    "/affiliate-disclosure": {},
-    "/contact": {},
-    "/comparisons": {},
-    "/editorial-policy": {},
-    "/cookie-policy": {},
     "/about": {},
-    "/guides": {},
+    "/_not-found": {},
+    "/affiliate-disclosure": {},
+    "/best": {},
+    "/comparisons": {},
+    "/contact": {},
     "/news": {},
+    "/cookie-policy": {},
+    "/editorial-policy": {},
+    "/privacy-policy": {},
+    "/guides": {},
     "/": {},
     "/reviews": {},
-    "/privacy-policy": {},
     "/terms": {},
     "/search": {}
   }
