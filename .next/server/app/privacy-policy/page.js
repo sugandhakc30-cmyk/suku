@@ -308,21 +308,199 @@ __webpack_require__.r(__webpack_exports__);
 
 const metadata = {
     title: "Privacy Policy — Sugandha Tech",
-    description: "Privacy policy covering cookies, analytics, forms and affiliate links.",
+    description: "Learn what information Sugandha Tech and its service providers may collect, how it is used, and the choices available to you.",
     alternates: {
         canonical: `${(0,_lib_seo__WEBPACK_IMPORTED_MODULE_1__/* .siteMeta */ .N)().baseUrl}/privacy-policy`
     }
 };
 function PrivacyPolicy() {
-    return /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+    return /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
+        className: "mx-auto max-w-3xl",
         children: [
-            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h1", {
-                className: "text-2xl font-bold",
-                children: "Privacy Policy"
+            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", {
+                className: "mb-8 border-b border-neutral-200 pb-6",
+                children: [
+                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                        className: "text-sm font-semibold uppercase tracking-wide text-brand-600",
+                        children: "Sugandha Tech"
+                    }),
+                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h1", {
+                        className: "mt-2 text-3xl font-bold text-neutral-900",
+                        children: "Privacy Policy"
+                    }),
+                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                        className: "mt-3 text-sm text-neutral-500",
+                        children: "Last updated: December 22, 2026"
+                    }),
+                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                        className: "mt-4 leading-7 text-neutral-600",
+                        children: "This policy explains how Sugandha Tech handles information when you visit sugandhatech.in.net or contact us. Third-party services linked to or used by this website may have their own privacy practices."
+                    })
+                ]
             }),
-            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
-                className: "mt-4",
-                children: "Privacy Policy for Sugandha Tech At Sugandha Tech (sugandhatech.in.net), the privacy of our visitors is of extreme importance to us. This Privacy Policy outlines the types of personal information received and collected by Sugandha Tech and how it is used. 1. Information We Collect We collect information you provide directly to us, such as when you subscribe to our newsletter or contact us. We also automatically collect certain technical data when you visit our website, including your IP address, browser type, device information, and pages viewed. 2. Cookies and Tracking Technologies Sugandha Tech uses cookies and similar tracking technologies to enhance user experience, analyze website traffic, and deliver customized content. 3. Google AdSense and Third-Party Advertising - Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to our website or other websites. - Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our site and/or other sites on the Internet. - Users may opt out of personalized advertising by visiting Google Ads Settings (https://www.google.com/settings/ads). Alternatively, you can opt out of third-party vendor use of cookies for personalized advertising by visiting www.aboutads.info. 4. Affiliate Links Disclosure Sugandha Tech participates in affiliate marketing programs. Some articles contain affiliate links, which means we may earn a small commission if you click through and make a purchase, at no additional cost to you. 5. Data Security & Contact Information We take reasonable measures to protect your personal information against unauthorized access or alteration. If you have any questions or concerns regarding this Privacy Policy, please contact us at support@sugandhatech.in.net.."
+            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                className: "space-y-8 leading-7 text-neutral-700",
+                children: [
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Information we may collect"
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "If you contact us, we receive the information you choose to include, such as your name, email address, and message. Our hosting provider and other technical service providers may process basic connection information—such as IP address, browser, device, and requested pages—to deliver, secure, and maintain the website."
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "How information is used"
+                            }),
+                            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("ul", {
+                                className: "mt-2 list-disc space-y-2 pl-6",
+                                children: [
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("li", {
+                                        children: "To operate, maintain, and protect the website."
+                                    }),
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("li", {
+                                        children: "To respond to questions and other messages you send us."
+                                    }),
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("li", {
+                                        children: "To understand site usage where analytics or measurement tools are enabled."
+                                    }),
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("li", {
+                                        children: "To support advertising and affiliate links described below."
+                                    })
+                                ]
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Cookies, advertising, and affiliate links"
+                            }),
+                            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", {
+                                className: "mt-2",
+                                children: [
+                                    "Sugandha Tech may display advertising through Google AdSense. Google and other advertising partners may use cookies or similar technologies to serve or measure ads, subject to their own policies and your settings. You can review or change Google's ad personalization settings at",
+                                    " ",
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("a", {
+                                        className: "text-brand-600 underline",
+                                        href: "https://adssettings.google.com/",
+                                        target: "_blank",
+                                        rel: "noreferrer",
+                                        children: "Google Ads Settings"
+                                    }),
+                                    ". For more information about interest-based advertising choices, visit",
+                                    " ",
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("a", {
+                                        className: "text-brand-600 underline",
+                                        href: "https://www.aboutads.info/choices/",
+                                        target: "_blank",
+                                        rel: "noreferrer",
+                                        children: "aboutads.info"
+                                    }),
+                                    "."
+                                ]
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "Some links are affiliate links. If you follow one, the retailer or affiliate partner may use cookies or similar methods to attribute a purchase. Any resulting commission does not increase your purchase price."
+                            }),
+                            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", {
+                                className: "mt-2",
+                                children: [
+                                    "See our ",
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("a", {
+                                        className: "text-brand-600 underline",
+                                        href: "/cookie-policy",
+                                        children: "Cookie Policy"
+                                    }),
+                                    " and ",
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("a", {
+                                        className: "text-brand-600 underline",
+                                        href: "/affiliate-disclosure",
+                                        children: "Affiliate Disclosure"
+                                    }),
+                                    " for more information."
+                                ]
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "When information may be shared"
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "Information may be processed by providers that help host, secure, measure, or support the website, and by advertising or affiliate partners when you interact with their services. We may also disclose information when required by law or when reasonably necessary to protect the website, its visitors, or our rights. Those third parties handle information under their own policies."
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Your choices and data requests"
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "You can manage or delete cookies through your browser settings and use the advertising controls linked above. If you have contacted us and want to ask about, correct, or delete information in your message, email us. We will review requests subject to applicable law and any records we are required to retain."
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Children's privacy"
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "This website is intended for a general audience and is not directed to children under 13. We do not knowingly seek to collect personal information from children under 13. If you believe a child has sent us personal information, please contact us so we can review the request."
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Changes to this policy"
+                            }),
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("p", {
+                                className: "mt-2",
+                                children: "We may update this policy as the website or its services change. The revised version will be posted on this page with an updated date."
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", {
+                        children: [
+                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
+                                className: "text-xl font-semibold text-neutral-900",
+                                children: "Contact"
+                            }),
+                            /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", {
+                                className: "mt-2",
+                                children: [
+                                    "Questions or privacy requests? Email ",
+                                    /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("a", {
+                                        className: "text-brand-600 underline",
+                                        href: "mailto:sugandhakc30@gmail.com",
+                                        children: "sugandhakc30@gmail.com"
+                                    }),
+                                    "."
+                                ]
+                            })
+                        ]
+                    })
+                ]
             })
         ]
     });
@@ -338,7 +516,7 @@ function PrivacyPolicy() {
 var __webpack_require__ = require("../../webpack-runtime.js");
 __webpack_require__.C(exports);
 var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
-var __webpack_exports__ = __webpack_require__.X(0, [478,94,498], () => (__webpack_exec__(7271)));
+var __webpack_exports__ = __webpack_require__.X(0, [478,94,785], () => (__webpack_exec__(7271)));
 module.exports = __webpack_exports__;
 
 })();

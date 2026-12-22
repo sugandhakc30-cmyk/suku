@@ -1,15 +1,6 @@
-exports.id = 498;
-exports.ids = [498];
+exports.id = 785;
+exports.ids = [785];
 exports.modules = {
-
-/***/ 9477:
-/***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
-
-Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6403));
-Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 54));
-Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 954, 23))
-
-/***/ }),
 
 /***/ 3471:
 /***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
@@ -19,6 +10,15 @@ Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 831, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 6926, 23));
 Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 4282, 23))
+
+/***/ }),
+
+/***/ 7804:
+/***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
+
+Promise.resolve(/* import() eager */).then(__webpack_require__.t.bind(__webpack_require__, 954, 23));
+Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 6403));
+Promise.resolve(/* import() eager */).then(__webpack_require__.bind(__webpack_require__, 54))
 
 /***/ }),
 
@@ -490,20 +490,6 @@ function Footer() {
                                     children: [
                                         /*#__PURE__*/ jsx_runtime_.jsx("li", {
                                             children: /*#__PURE__*/ jsx_runtime_.jsx((link_default()), {
-                                                href: "/affiliate-disclosure",
-                                                className: "text-neutral-600 hover:text-brand-600 transition-colors",
-                                                children: "Affiliate Disclosure"
-                                            })
-                                        }),
-                                        /*#__PURE__*/ jsx_runtime_.jsx("li", {
-                                            children: /*#__PURE__*/ jsx_runtime_.jsx((link_default()), {
-                                                href: "/editorial-policy",
-                                                className: "text-neutral-600 hover:text-brand-600 transition-colors",
-                                                children: "Editorial Policy"
-                                            })
-                                        }),
-                                        /*#__PURE__*/ jsx_runtime_.jsx("li", {
-                                            children: /*#__PURE__*/ jsx_runtime_.jsx((link_default()), {
                                                 href: "/privacy-policy",
                                                 className: "text-neutral-600 hover:text-brand-600 transition-colors",
                                                 children: "Privacy Policy"
@@ -521,6 +507,20 @@ function Footer() {
                                                 href: "/terms",
                                                 className: "text-neutral-600 hover:text-brand-600 transition-colors",
                                                 children: "Terms of Service"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ jsx_runtime_.jsx("li", {
+                                            children: /*#__PURE__*/ jsx_runtime_.jsx((link_default()), {
+                                                href: "/affiliate-disclosure",
+                                                className: "text-neutral-600 hover:text-brand-600 transition-colors",
+                                                children: "Affiliate Disclosure"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ jsx_runtime_.jsx("li", {
+                                            children: /*#__PURE__*/ jsx_runtime_.jsx((link_default()), {
+                                                href: "/editorial-policy",
+                                                className: "text-neutral-600 hover:text-brand-600 transition-colors",
+                                                children: "Editorial Policy"
                                             })
                                         })
                                     ]

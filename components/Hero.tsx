@@ -31,7 +31,7 @@ export default function Hero() {
           <div className="flex flex-wrap gap-6 pt-4 text-sm">
             <div>
               <div className="font-bold text-2xl text-neutral-900">Research-led</div>
-              <p className="text-neutral-600">Review coverage built around specs, comparisons, and real-world use.</p>
+              <p className="text-neutral-600">Review coverage built around product specifications, comparisons, and use cases.</p>
             </div>
             <div>
               <div className="font-bold text-2xl text-neutral-900">Buying guides</div>
@@ -59,8 +59,8 @@ export default function Hero() {
                       <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
                     </svg>
                   </div>
-                  <p className="text-white font-bold text-lg">Expert Reviews</p>
-                  <p className="text-brand-100 text-sm mt-2">Thoroughly tested products</p>
+                  <p className="text-white font-bold text-lg">Product Research</p>
+                  <p className="text-brand-100 text-sm mt-2">Clear, research-based product coverage</p>
                 </div>
               </div>
 
@@ -79,8 +79,8 @@ export default function Hero() {
                       </div>
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm font-semibold text-neutral-900">Expert Tested & Verified</p>
-                      <p className="text-xs text-neutral-600 mt-0.5">Real-world testing by experienced reviewers</p>
+                      <p className="text-sm font-semibold text-neutral-900">Research-Based Analysis</p>
+                      <p className="text-xs text-neutral-600 mt-0.5">We analyze specifications, retailer listings, and available reporting</p>
                     </div>
                   </div>
 

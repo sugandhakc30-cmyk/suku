@@ -56,11 +56,11 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-neutral-900 mb-5 text-sm uppercase tracking-wider">Policies</h4>
             <ul className="space-y-3 text-sm">
-              <li><Link href="/affiliate-disclosure" className="text-neutral-600 hover:text-brand-600 transition-colors">Affiliate Disclosure</Link></li>
-              <li><Link href="/editorial-policy" className="text-neutral-600 hover:text-brand-600 transition-colors">Editorial Policy</Link></li>
               <li><Link href="/privacy-policy" className="text-neutral-600 hover:text-brand-600 transition-colors">Privacy Policy</Link></li>
               <li><Link href="/cookie-policy" className="text-neutral-600 hover:text-brand-600 transition-colors">Cookie Policy</Link></li>
               <li><Link href="/terms" className="text-neutral-600 hover:text-brand-600 transition-colors">Terms of Service</Link></li>
+              <li><Link href="/affiliate-disclosure" className="text-neutral-600 hover:text-brand-600 transition-colors">Affiliate Disclosure</Link></li>
+              <li><Link href="/editorial-policy" className="text-neutral-600 hover:text-brand-600 transition-colors">Editorial Policy</Link></li>
             </ul>
           </div>
 

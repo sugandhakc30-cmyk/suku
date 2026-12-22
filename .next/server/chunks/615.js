@@ -2953,6 +2953,97 @@ const products = [
                 body: "The Lisowod smart portable projector offers an advertised combination of built-in apps, WiFi, Bluetooth, 4K input support, electric focus, and 4-point keystone correction. These features may make it convenient for casual home cinema and backyard entertainment, but verify native resolution, brightness, and streaming-app compatibility before purchasing."
             }
         ]
+    },
+    {
+        id: "jbl-bar-1000mk2-7-1-4-dolby-atmos-soundbar",
+        name: "JBL Bar 1000MK2 – 7.1.4 Channel Dolby Atmos Soundbar with Detachable Speakers",
+        category: "Soundbars & Home Theater Audio",
+        image: "/images/hh.jpg",
+        description: "The JBL Bar 1000MK2 is a 7.1.4-channel soundbar system featuring detachable wireless surround speakers, MultiBeam 3.0, Dolby Atmos, DTS:X, 480W RMS output, and a 10-inch wireless subwoofer. It also supports PureVoice 2.0, SmartDetails, HDMI eARC, Dolby Vision passthrough, and voice assistant-enabled speakers.",
+        summary: "The JBL Bar 1000MK2 is designed to bring immersive cinematic audio into your living room without requiring a traditional multi-speaker receiver setup. Its 7.1.4-channel configuration, detachable wireless surround speakers, Dolby Atmos, DTS:X, and 10-inch subwoofer provide an appealing home theater package. MultiBeam 3.0 and JBL's audio-enhancement features add further flexibility for movies, television, and music.",
+        pros: [
+            "7.1.4-channel surround sound system",
+            "480W RMS total speaker output",
+            "Dolby Atmos and DTS:X support",
+            "Detachable wireless surround speakers",
+            "10-inch wireless subwoofer",
+            "MultiBeam 3.0 technology",
+            "PureVoice 2.0 dialogue enhancement",
+            "SmartDetails audio technology",
+            "HDMI eARC connectivity",
+            "HDR10+ and Dolby Vision passthrough",
+            "Bluetooth 5.3 connectivity",
+            "Wi-Fi connectivity",
+            "Works with voice assistant-enabled speakers",
+            "JBL ONE app support"
+        ],
+        cons: [
+            "Premium home theater systems can require a significant investment",
+            "The subwoofer requires additional floor space",
+            "Detachable surround speakers need charging",
+            "Surround speaker battery life varies with volume and content",
+            "Best surround effects require suitable room placement",
+            "Full Dolby Atmos and DTS:X benefits depend on compatible content",
+            "Large soundbar and subwoofer may not suit compact rooms",
+            "Some smart features and services may vary by region"
+        ],
+        affiliateUrl: "https://link.amazon/B040pdwb0",
+        published: "December 2026",
+        heroLabel: "7.1.4 Dolby Atmos Soundbar System",
+        reviewSections: [
+            {
+                heading: "7.1.4-Channel Surround Sound",
+                body: "The JBL Bar 1000MK2 features a 7.1.4-channel configuration designed to create an immersive home theater experience. Its multiple speaker drivers and up-firing speakers help deliver surround and height effects for compatible movies, television shows, and other entertainment."
+            },
+            {
+                heading: "Dolby Atmos and DTS:X",
+                body: "Dolby Atmos and DTS:X support allows the soundbar to reproduce compatible spatial audio formats. These technologies are designed to create a more three-dimensional listening experience, with sound effects that can appear to move around and above the listening area."
+            },
+            {
+                heading: "Detachable Wireless Surround Speakers",
+                body: "One of the standout features is the pair of detachable wireless surround speakers. They can be removed from the main soundbar and positioned behind or beside the seating area to create a more convincing surround sound setup without running speaker cables across the room. JBL lists up to 10 hours of battery playtime, depending on volume and content."
+            },
+            {
+                heading: "480W RMS Audio Output",
+                body: "The system provides 480W RMS total speaker output at the specified test conditions. This includes power allocated to the main soundbar, detachable surround speakers, and subwoofer. The RMS rating provides a useful comparison point, although real-world loudness and sound quality also depend on speaker design and room acoustics."
+            },
+            {
+                heading: "10-Inch Wireless Subwoofer",
+                body: "The included 10-inch wireless subwoofer is designed to deliver deeper bass for movie soundtracks, action scenes, music, and gaming. Its wireless connection provides more flexibility when choosing a suitable placement location in the room."
+            },
+            {
+                heading: "MultiBeam 3.0 Technology",
+                body: "MultiBeam 3.0 is designed to create a wider soundstage by directing sound around the listening area. It complements the detachable surround speakers and helps make everyday television and compatible entertainment feel more immersive."
+            },
+            {
+                heading: "PureVoice 2.0 and SmartDetails",
+                body: "PureVoice 2.0 is designed to improve dialogue clarity, helping conversations remain easier to hear during movies and television shows. SmartDetails focuses on bringing out subtle audio elements, adding more detail to compatible entertainment."
+            },
+            {
+                heading: "HDMI eARC and Video Passthrough",
+                body: "The JBL Bar 1000MK2 includes HDMI eARC connectivity and supports HDR10+ and Dolby Vision passthrough. This makes it suitable for connecting to compatible televisions and home theater sources. The system also includes multiple HDMI inputs, giving users additional connection flexibility."
+            },
+            {
+                heading: "Bluetooth, Wi-Fi and JBL ONE App",
+                body: "Bluetooth and Wi-Fi connectivity provide options for wireless audio and connected features. The JBL ONE app supports setup and sound customization, including equalizer adjustments and compatible music services. Available services and features may vary by region."
+            },
+            {
+                heading: "Voice Assistant Compatibility",
+                body: "The system is designed to work with voice assistant-enabled speakers, allowing it to fit into compatible smart home audio environments. Buyers should check their existing assistant devices and regional service availability before relying on a particular voice-control feature."
+            },
+            {
+                heading: "Who Should Consider It?",
+                body: "The JBL Bar 1000MK2 is worth considering for movie enthusiasts, home theater fans, and gamers who want immersive surround sound without installing a traditional wired speaker system. Its detachable speakers and dedicated subwoofer are particularly appealing for flexible living-room entertainment setups."
+            },
+            {
+                heading: "Who Should Skip It?",
+                body: "Users with very limited room space, smaller entertainment budgets, or no need for surround sound may prefer a simpler stereo soundbar. Buyers who want a fully customizable home theater system with separate wired speakers and an AV receiver may prefer a traditional surround sound setup."
+            },
+            {
+                heading: "Final Verdict",
+                body: "The JBL Bar 1000MK2 combines 7.1.4-channel audio, 480W RMS output, Dolby Atmos, DTS:X, detachable wireless surround speakers, MultiBeam 3.0, and a 10-inch subwoofer. Its wireless surround design and modern connectivity make it an attractive option for users looking to upgrade their television audio into a more immersive home theater experience."
+            }
+        ]
     }
 ];
 /* unused harmony default export */ var __WEBPACK_DEFAULT_EXPORT__ = ((/* unused pure expression or super */ null && (products)));

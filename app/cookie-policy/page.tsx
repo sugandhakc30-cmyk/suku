@@ -3,31 +3,70 @@ import { siteMeta } from '../../lib/seo'
 
 export const metadata: Metadata = {
   title: 'Cookie Policy — Sugandha Tech',
-  description: 'Cookie policy and how visitors can manage cookies.',
+  description: 'Learn how cookies and similar technologies may be used on Sugandha Tech and how you can manage them.',
   alternates: { canonical: `${siteMeta().baseUrl}/cookie-policy` }
 }
 
 export default function CookiePolicy() {
   return (
-    <div>
-      <h1 className="text-2xl font-bold">Cookie Policy</h1>
-      <p className="mt-4">Cookie Policy for Sugandha Tech
+    <article className="mx-auto max-w-3xl">
+      <header className="mb-8 border-b border-neutral-200 pb-6">
+        <p className="text-sm font-semibold uppercase tracking-wide text-brand-600">Sugandha Tech</p>
+        <h1 className="mt-2 text-3xl font-bold text-neutral-900">Cookie Policy</h1>
+        <p className="mt-3 text-sm text-neutral-500">Last updated: December 22, 2026</p>
+        <p className="mt-4 leading-7 text-neutral-600">
+          This policy describes cookies and similar technologies that may be used when you visit sugandhatech.in.net, including technologies operated by third-party service providers.
+        </p>
+      </header>
 
-Sugandha Tech (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) uses cookies and similar tracking technologies on sugandhatech.in.net to improve your browsing experience, analyze site traffic, and deliver relevant content and advertisements.
+      <div className="space-y-8 leading-7 text-neutral-700">
+        <section>
+          <h2 className="text-xl font-semibold text-neutral-900">What are cookies?</h2>
+          <p className="mt-2">
+            Cookies are small text files that a website or service may store in your browser or on your device. Similar technologies, such as pixels or local storage, can help services remember a browser, measure activity, or support advertising.
+          </p>
+        </section>
 
-1. What Are Cookies?
-Cookies are small text files stored on your device (computer, tablet, or mobile) when you visit a website. They help the website recognize your device and remember key preferences or settings over time.
+        <section>
+          <h2 className="text-xl font-semibold text-neutral-900">How cookies may be used</h2>
+          <ul className="mt-2 list-disc space-y-2 pl-6">
+            <li><strong>Site operation and security:</strong> to support reliable delivery and protect the website.</li>
+            <li><strong>Measurement:</strong> where enabled, to understand traffic and how visitors use the site.</li>
+            <li><strong>Advertising:</strong> Google AdSense and other advertising partners may use cookies to serve, personalize, or measure ads, subject to their own policies and your settings.</li>
+            <li><strong>Affiliate referrals:</strong> retailers or affiliate partners may use technologies to attribute visits or qualifying purchases after you follow an affiliate link.</li>
+          </ul>
+          <p className="mt-2">
+            The cookies used and their duration can vary by browser, service, and your settings. Third-party providers determine their own practices.
+          </p>
+        </section>
 
-2. Types of Cookies We Use
-- Essential Cookies: Necessary for the website to function properly, enabling core features such as site security and network management.
-- Analytics & Performance Cookies: Help us understand how visitors interact with our content, identifying popular pages and improving website performance.
-- Advertising & Third-Party Cookies: Third-party vendors (such as Google AdSense) use cookies to serve ads based on your prior visits to our site or other websites on the internet.
+        <section>
+          <h2 className="text-xl font-semibold text-neutral-900">Managing your choices</h2>
+          <p className="mt-2">
+            Most browsers let you review, block, or delete cookies through their privacy settings. Blocking some cookies may affect how third-party features or services work. To manage Google ad personalization, visit{' '}
+            <a className="text-brand-600 underline" href="https://adssettings.google.com/" target="_blank" rel="noreferrer">Google Ads Settings</a>.
+            You can also review advertising choices at{' '}
+            <a className="text-brand-600 underline" href="https://www.aboutads.info/choices/" target="_blank" rel="noreferrer">aboutads.info</a>.
+          </p>
+          <p className="mt-2">
+            Your browser settings apply to that browser and device. If you use another browser or device, you may need to set your preferences there as well.
+          </p>
+        </section>
 
-3. Managing and Disabling Cookies
-You can control or delete cookies through your web browser settings at any time. Most browsers allow you to block cookies or alert you when a cookie is being set. Please note that disabling cookies may affect certain functionality on our website.
+        <section>
+          <h2 className="text-xl font-semibold text-neutral-900">Third-party services</h2>
+          <p className="mt-2">
+            Ads, affiliate links, and external websites may be provided by third parties. When you interact with them, their cookies and privacy practices are governed by their own policies. For details about information handling on this website, see our <a className="text-brand-600 underline" href="/privacy-policy">Privacy Policy</a>.
+          </p>
+        </section>
 
-4. Contact Us
-If you have questions about our use of cookies, please contact us at support@sugandhatech.in.net..</p>
-    </div>
+        <section>
+          <h2 className="text-xl font-semibold text-neutral-900">Changes and contact</h2>
+          <p className="mt-2">
+            We may revise this policy when our website or services change. The current version and its update date will appear on this page. Questions? Email <a className="text-brand-600 underline" href="mailto:sugandhakc30@gmail.com">sugandhakc30@gmail.com</a>.
+          </p>
+        </section>
+      </div>
+    </article>
   )
 }
